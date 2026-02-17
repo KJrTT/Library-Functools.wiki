@@ -13,8 +13,8 @@
 #### 10. [Композиция и организация результата](https://github.com/KJrTT/Library-Functools/wiki/Композиция-и-организация-результата)
 
 # Модуль 3. Практическое применение
-#### 11. [Формулировка прикладной задачи](https://github.com/KJrTT/Library-Functools/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D1%83%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B8)
-#### 12. [Архитектура решения]()
-#### 13. [Этапы реализации]()
-#### 14. [Возникшие сложности и ограничения]()
-#### 15. [Итоговая оценка инструмента]()
+#### 11. [Формулировка прикладной задачи](https://github.com/KJrTT/Library-Functools/wiki/Формулировка-прикладной-задачи)
+#### 12. [Архитектура решения](https://github.com/KJrTT/Library-Functools/wiki/Архитектура-решения)
+#### 13. [Этапы реализации](https://github.com/KJrTT/Library-Functools/wiki/Этапы-реализации)
+#### 14. [Возникшие сложности и ограничения](https://github.com/KJrTT/Library-Functools/wiki/Возникшие-сложности-и-ограничения)
+#### 15. [Итоговая оценка инструмента](https://github.com/KJrTT/Library-Functools/wiki/Итоговая-оценка-инструмента)
